@@ -2,7 +2,7 @@
 
 **github仓库位置**
 
-https://github.com/Eleanor-123-123/work
+https://github.com/Eleanor-123-123/work/tree/main
 
 > 姓名：`江姜`  
 > 团队：`组五`  
