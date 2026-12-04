@@ -374,7 +374,7 @@ git push -u origin main
 **解决方法：** 将图片放入 `imgs` 文件夹，并使用：
 
 ```md
-![图片说明](images/图片文件名.png)
+![图片说明](imgs/图片文件名.png)
 ```
 
 图片代码前后不要使用三个反引号。通过 `Ctrl + Shift + V` 检查预览结果。
