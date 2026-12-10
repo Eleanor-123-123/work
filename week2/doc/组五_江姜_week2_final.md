@@ -82,7 +82,7 @@ ls backup
 
 **实验截图：**终端显示 `touch`、`mv`、`rm` 及前后 `ls` 的结果。
 
-![任务1文件创建、移动与删除](..\imgs\1.png)
+![任务1文件创建、移动与删除](../imgs/1.png)
 
 #### 1.2 使用 grep 搜索文件内容
 
@@ -118,7 +118,7 @@ grep -rn 'ROS' grep_demo
 
 **运行结果：**两个文件都在第 2 行匹配到 `ROS`。
 
-![任务1 grep 指定文件与递归搜索结果](..\imgs\2.png)
+![任务1 grep 指定文件与递归搜索结果](../imgs/2.png)
 
 #### 1.3 安装并验证 tree 软件
 
@@ -142,7 +142,7 @@ tree grep_demo
 
 **运行结果：**软件安装成功，`dpkg` 和 `tree` 的输出均可验证。
 
-![任务1 安装 tree、dpkg 验证及目录结构](..\imgs\3.png)
+![任务1 安装 tree、dpkg 验证及目录结构](../imgs/3.png)
 
 #### 1.4 查看并终止进程
 
@@ -172,7 +172,7 @@ ps -p $! -o pid,comm
 
 **运行结果：**终止前能查到 `sleep`，终止后查不到。
 
-![任务1 使用 ps 和 kill 查看并终止进程](..\imgs\4.png)
+![任务1 使用 ps 和 kill 查看并终止进程](../imgs/4.png)
 
 ### 任务 2：Python 基础编程练习
 
@@ -208,7 +208,7 @@ python3 hello.py
 
 `python3` 启动 Python 解释器并执行指定文件。截图中的实际输出为 `Hello, Python!`。
 
-![任务2 Python 版本与 hello.py 运行结果](..\imgs\5.png)
+![任务2 Python 版本与 hello.py 运行结果](../imgs/5.png)
 
 #### 2.2 两整数求和程序
 
@@ -231,7 +231,7 @@ python3 sum.py
 
 **运行结果：**正整数和含负整数的两组输入都得到正确的求和结果。提交源码为 `task2/hello.py` 和 `task2/sum.py`。
 
-![任务2 sum.py 的两组输入与实际输出](..\imgs\6.png)
+![任务2 sum.py 的两组输入与实际输出](../imgs/6.png)
 
 ### 任务 3：ROS1 Noetic 安装与验证
 
@@ -255,7 +255,7 @@ command -v roscore
 
 检查当前环境是否能找到 `roscore` 命令；安装前没有输出路径。
 
-![任务3 安装前检查：没有 ROS 目录、发行版变量和 roscore 命令](..\imgs\7.png)
+![任务3 安装前检查：没有 ROS 目录、发行版变量和 roscore 命令](../imgs/7.png)
 
 ```bash
 sudo apt update
@@ -271,7 +271,7 @@ sudo apt install curl
 
 安装过程中使用 `curl` 下载 `ros-apt-source` 安装包，并通过 `sudo apt install /tmp/ros-apt-source.deb` 安装；该步骤把 ROS 软件源加入系统。随后执行 `sudo apt update`，终端出现来自 `packages.ros.org` 的软件包索引。
 
-![任务3 更新 apt、安装 curl 并配置 ROS 软件源](..\imgs\8.png)
+![任务3 更新 apt、安装 curl 并配置 ROS 软件源](../imgs/8.png)
 
 ```bash
 apt-cache policy ros-noetic-desktop-full
@@ -279,7 +279,7 @@ apt-cache policy ros-noetic-desktop-full
 
 `apt-cache policy` 查询该软件包的候选版本和来源；截图显示 ROS 软件源提供 `ros-noetic-desktop-full`。
 
-![任务3 更新 ROS 软件包索引并检查候选版本](..\imgs\9.png)
+![任务3 更新 ROS 软件包索引并检查候选版本](../imgs/9.png)
 
 ```bash
 sudo apt install ros-noetic-desktop-full
@@ -287,9 +287,9 @@ sudo apt install ros-noetic-desktop-full
 
 安装 ROS Noetic 桌面完整版。安装结束后的截图显示多个 `ros-noetic-*` 软件包完成 `Setting up`，并且 `/opt/ros/noetic` 下出现 `bin`、`etc`、`lib`、`setup.bash` 等文件。
 
-![任务3 开始安装 ros-noetic-desktop-full](..\imgs\10.jpg)
+![任务3 开始安装 ros-noetic-desktop-full](../imgs/10.jpg)
 
-![任务3 软件包安装结束并检查 opt/ros/noetic 目录](..\imgs\11.jpg)
+![任务3 软件包安装结束并检查 opt/ros/noetic 目录](../imgs/11.jpg)
 
 #### 3.2 加载环境并检查命令
 
@@ -329,9 +329,9 @@ tail -n 1 ~/.bashrc
 
 `tail -n 1` 显示文件最后一行。截图显示追加的 `source /opt/ros/noetic/setup.bash`。
 
-![任务3 加载 Noetic 环境并检查 ROS 变量](..\imgs\12.jpg)
+![任务3 加载 Noetic 环境并检查 ROS 变量](../imgs/12.jpg)
 
-![任务3 将 setup.bash 写入 bashrc 并验证最后一行](..\imgs\13.jpg)
+![任务3 将 setup.bash 写入 bashrc 并验证最后一行](../imgs/13.jpg)
 
 #### 3.3 初始化 rosdep 并验证 ROS Master
 
@@ -353,7 +353,7 @@ rosdep update --rosdistro=noetic --include-eol-distros
 
 `rosdep update` 更新依赖索引；`--rosdistro=noetic` 指定当前发行版；`--include-eol-distros` 允许更新已经结束维护的发行版数据。首次网络连接到 `raw.githubusercontent.com` 时出现 `Connection reset by peer`；再次执行后，终端显示 `updated cache in /home/eleanor/.ros/rosdep/sources.cache`。
 
-![任务3 rosdep 初始化、首次网络错误和随后更新成功](..\imgs\15.jpg)
+![任务3 rosdep 初始化、首次网络错误和随后更新成功](../imgs/15.jpg)
 
 ```bash
 roscore
@@ -369,7 +369,7 @@ rosnode list
 
 **运行结果：**ROS 环境、rosdep 缓存和 Master 均得到验证。
 
-![任务3 rosnode list 显示 rosout](..\imgs\14.jpg)
+![任务3 rosnode list 显示 rosout](../imgs/14.jpg)
 
 `roscore` 正在运行的窗口还出现在下文任务 4 的三终端通信截图中。
 
@@ -415,7 +415,7 @@ ls
 
 **运行结果：**Catkin 工作空间创建并构建成功。
 
-![任务4.1 工作空间构建及环境检查](..\imgs\16.jpg)
+![任务4.1 工作空间构建及环境检查](../imgs/16.jpg)
 
 #### 4.2 创建 beginner_tutorials 功能包
 
@@ -453,7 +453,7 @@ ls ~/catkin_ws/src/beginner_tutorials
 
 **运行结果：**功能包创建成功，并能通过 `rospack find` 找到。
 
-![任务4.2 创建并查找 beginner_tutorials 功能包](..\imgs\17.jpg)
+![任务4.2 创建并查找 beginner_tutorials 功能包](../imgs/17.jpg)
 
 #### 4.3 编写并运行 Hello ROS 节点
 
@@ -495,7 +495,7 @@ rosrun beginner_tutorials hello_ros.py
 
 **运行结果：**Hello ROS 节点成功执行。
 
-![任务4.3 Hello ROS 节点运行结果](..\imgs\18.jpg)
+![任务4.3 Hello ROS 节点运行结果](../imgs/18.jpg)
 
 #### 4.4 编写发布者和订阅者
 
@@ -552,7 +552,7 @@ catkin_make
 
 **运行结果：**`CMakeLists.txt` 配置生效，工作空间重新构建成功。
 
-![任务4.4 CMakeLists.txt 最终配置和构建结果](..\imgs\19.jpg)
+![任务4.4 CMakeLists.txt 最终配置和构建结果](../imgs/19.jpg)
 
 ```bash
 grep -n -A5 'catkin_install_python' ~/catkin_ws/src/beginner_tutorials/CMakeLists.txt
@@ -568,7 +568,7 @@ source devel/setup.bash
 
 再次确认构建没有报错，并加载工作空间环境。
 
-![任务4.4 检查实际生效的安装配置](..\imgs\20.jpg)
+![任务4.4 检查实际生效的安装配置](../imgs/20.jpg)
 
 ##### 运行消息发布与订阅
 
@@ -600,11 +600,11 @@ rosrun beginner_tutorials listener.py
 
 **运行结果：**发布者输出 `hello world ...`，订阅者输出 `I heard: [hello world ...]`，说明两个节点能够通过 `/chatter` 话题通信。
 
-![任务4.4 talker 持续发布消息](..\imgs\21.jpg)
+![任务4.4 talker 持续发布消息](../imgs/21.jpg)
 
-![任务4.4 talker 运行及按 Ctrl+C 结束的记录](..\imgs\22.jpg)
+![任务4.4 talker 运行及按 Ctrl+C 结束的记录](../imgs/22.jpg)
 
-![任务4.4 roscore、talker 和 listener 同时运行](..\imgs\23.jpg)
+![任务4.4 roscore、talker 和 listener 同时运行](../imgs/23.jpg)
 
 ##### 使用 rqt_graph 查看通信关系
 
@@ -630,7 +630,7 @@ rqt_graph
 
 **运行结果：**通信图显示 `talker → /chatter → listener` 的发布与订阅关系。
 
-![任务4.4 rqt_graph 通信图](..\imgs\24.jpg)
+![任务4.4 rqt_graph 通信图](../imgs/24.jpg)
 
 ##### 观察 listener 节点重名现象
 
@@ -665,7 +665,7 @@ rosrun beginner_tutorials listener.py
 
 **实际观察：**截图中右侧终端显示 `shutdown request: [/listener] Reason: new node registered with same name`，随后返回命令提示符；左侧终端没有显示退出提示。因此，这张截图能够证明发生了同名节点冲突，但不能写成“截图证明第一个 listener 已退出”。实验时右侧的 `talker` 已按 `Ctrl+C` 停止，所以左侧也没有新的接收日志。
 
-![任务4.4 两个同名 listener 的实验截图](..\imgs\25.jpg)
+![任务4.4 两个同名 listener 的实验截图](../imgs/25.jpg)
 
 **一句话记录：**去掉 `anonymous=True` 后启动第二个同名 `listener`，截图中右侧实例收到同名节点的关闭请求并退出，左侧实例未显示退出提示。
 
@@ -724,7 +724,7 @@ rosrun turtlesim turtle_teleop_key
 
 **实际运行结果：
 
-![任务5.1 键盘控制小乌龟](..\imgs\26.jpg)
+![任务5.1 键盘控制小乌龟](../imgs/26.jpg)
 
 #### 5.2 查询话题并使用终端发送速度指令
 
@@ -772,7 +772,7 @@ rostopic pub -r 2 /turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0, y: 0.0
 
 **实际运行结果：**
  
-![任务5.2 从终端发布速度指令](..\imgs\27.jpg)
+![任务5.2 从终端发布速度指令](../imgs/27.jpg)
 
 
 #### 5.3 编写 Python 节点控制小乌龟画圆
@@ -894,7 +894,7 @@ rosrun beginner_tutorials draw_circle.py
 
 **提交源码：**`beginner_tutorials/scripts/draw_circle.py`。
 
-![任务5.3 Python 程序控制小乌龟画圆](..\imgs\28.jpg)
+![任务5.3 Python 程序控制小乌龟画圆](../imgs/28.jpg)
 
 ### 任务 6：Launch 文件与命名空间入门
 
@@ -956,7 +956,7 @@ Launch 文件各部分的含义如下：
 - `output="screen"`：将节点输出显示在启动 Launch 文件的终端。
 - `<remap>`：把画圆程序发布的 `/turtle1/cmd_vel` 重映射到 `/sim_demo/turtle1/cmd_vel`，使它能控制位于 `sim_demo` 命名空间中的小乌龟。
 
-![任务6.1 Launch 文件内容](..\imgs\29.jpg)
+![任务6.1 Launch 文件内容](../imgs/29.jpg)
 
 #### 6.2 运行 Launch 文件并验证节点与话题
 
@@ -1001,7 +1001,7 @@ rostopic info /sim_demo/turtle1/cmd_vel
 查看命名空间中的速度话题，检查其消息类型、发布节点和订阅节点。通过实际输出判断画圆程序的速度消息是否发送到了命名空间中的 Turtlesim 节点。
 
 **实际运行结果：**
-![任务6.2 使用 roslaunch 启动两个节点](..\imgs\30.jpg)
+![任务6.2 使用 roslaunch 启动两个节点](../imgs/30.jpg)
 
 完成观察后，在运行 `roslaunch` 的终端按 `Ctrl+C` 结束两个节点。
 
@@ -1045,7 +1045,7 @@ rospack find beginner_tutorials
 
 **截图位置 6.3：**
 
-![任务6.3 加载 Catkin 工作空间并检查叠加路径](..\imgs\31.jpg)
+![任务6.3 加载 Catkin 工作空间并检查叠加路径](../imgs/31.jpg)
 
 ### 附加题：多乌龟控制与通信可视化
 
@@ -1096,7 +1096,7 @@ roslaunch beginner_tutorials two_turtles.launch
 **实际运行结果：**[填写两个仿真窗口是否成功打开。]
 
 > **截图 1：**插入两个 Turtlesim 窗口与 Launch 运行终端同框的截图。  
-> ![两个 Turtlesim 实例](..\imgs\32.jpg)
+> ![两个 Turtlesim 实例](../imgs/32.jpg)
 
 #### 2. 确认命名空间与速度话题
 
@@ -1129,7 +1129,7 @@ rostopic pub -r 2 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.5, y
 **第一次观察：**[填写 `sim1` 和 `sim2` 两个窗口各自的运动情况。]
 
 > **截图 2：**插入控制 `sim1` 的完整命令及两个窗口的截图。  
-> ![单独控制 sim1](..\imgs\33.jpg)
+> ![单独控制 sim1](../imgs/33.jpg)
 
 在该终端按 `Ctrl+C` 停止发送，再执行：
 
@@ -1142,7 +1142,7 @@ rostopic pub -r 2 /sim2/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.8, y
 **第二次观察：**[填写 `sim1` 和 `sim2` 两个窗口各自的运动情况。]
 
 > **截图 3：**插入控制 `sim2` 的完整命令及两个窗口的截图。  
-![单独控制 sim2](..\imgs\34.jpg)
+![单独控制 sim2](../imgs/34.jpg)
 
 **独立控制验证：**[根据上述两次观察，说明向一个实例发送速度指令时，另一个实例是否跟着运动。]
 
@@ -1160,7 +1160,7 @@ rqt_graph
 **实际运行结果：**[填写通信图中显示的两条连接关系。]
 
 > **截图 4：**插入能看清两个实例通信关系的 `rqt_graph` 截图。  
- ![双乌龟通信关系图](..\imgs\35.jpg)
+ ![双乌龟通信关系图](../imgs/35.jpg)
 
 #### 5. 使用 rqt_plot 绘制线速度曲线
 
@@ -1184,7 +1184,7 @@ rostopic pub -r 2 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0, y
 **实际运行结果：**[填写 `rqt_plot` 中实际显示的速度变化。]
 
 >**截图 5：**插入包含话题名称和线速度变化曲线的 `rqt_plot` 截图。  
-![sim1 线速度变化曲线](..\imgs\36.jpg)
+![sim1 线速度变化曲线](../imgs/36.jpg)
 
 #### 6. 附加题小结
 
