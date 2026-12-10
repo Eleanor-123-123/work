@@ -2,7 +2,8 @@
 
 > 姓名：江姜　日期：2026.12.09　环境：Ubuntu 20.04、Python 3.8.10、ROS1 Noetic
 >
-
+**github仓库位置：**
+https://github.com/Eleanor-123-123/work
 
 ## 1. 实验任务
 
